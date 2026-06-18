@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Adicione no final do seu arquivo globals.css */
+
+/* Impede a seleção de texto na área arrastável */
+.select-none {
+  user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Remove o brilho azul/cinza chato ao clicar em dispositivos touch */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
